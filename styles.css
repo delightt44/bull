@@ -1,0 +1,25 @@
+/* Navbar styles */
+.navbar {
+    border-radius: 0;
+    margin-bottom: 0;
+}
+
+/* Custom background for the mobile dropdown to distinguish it */
+#main-nav {
+    background-color: #f8f8f8;
+    border-top: 1px solid #e7e7e7;
+    text-align: center;
+}
+
+/* Tall section requirements */
+.main-content {
+    background-color: #cccccc; /* Distinguished background color */
+    height: 1000px;            /* Forces scrolling */
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+h3 {
+    font-weight: bold;
+}
